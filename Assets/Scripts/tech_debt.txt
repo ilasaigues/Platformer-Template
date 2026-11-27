@@ -9,3 +9,10 @@
 
 - Make hazards inherit from a "playerInteractable" class that the player can check instead of checking for hazards. Pass the player as a parameter
 - All keys, level ends, power granters/resetters, etc, should in herit from this
+
+--------------------------------------
+- implement buttons and doors (playerinteractable / activable)
+- implement bouncers (playerInteractable & activable?)
+- implement dash/double jump refreshers (playerInteractable)
+
+- RESPAWNING IS BROKEN, NEEDS TO BE RE-IMPLEMENTED FROM THE GROUND UP

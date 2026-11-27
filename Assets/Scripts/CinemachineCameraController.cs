@@ -18,8 +18,6 @@ public class CinemachineCameraController : MonoBehaviour
     public Vector2 GroundDamping;
     public Vector2 AirDamping;
 
-    [Inject]
-    GameManager _gameManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

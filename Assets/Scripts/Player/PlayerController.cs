@@ -26,19 +26,16 @@ namespace Game.Player
         [HideInInspector]
         public VFXSpawner VFXSpawner;
 
-        [Inject]
-        private SceneTransitionManager _sceneTransitionManager;
-
-        public GameManager GameManager;
-
-        [Inject]
-        public void Constructor(GameManager gameManager)
-        {
-            GameManager = gameManager;
-        }
-
-
         #endregion
+
+
+        public bool TravellingLevel;
+
+        public float BeforeTravelDelay = 1;
+        public float TraveltransitionDuration = 3;
+        public float AfterTravelDelay = 1;
+
+
 
         public PlayerStats PlayerStats;
         public AbilityStats AbilityStats;
@@ -100,6 +97,11 @@ namespace Game.Player
         private SoundEffectPlayer SFXPlayer;
         public PlayerSoundList SoundList;
 
+        public PlayerRespawn RespawnPrefab;
+
+        public PlayerRespawn CurrentRespawn { get; private set; }
+
+
         void Start()
         {
             TimeContext.CreateContextModules(gameObject);
@@ -115,10 +117,10 @@ namespace Game.Player
             BehaviourMachine.AddBehaviour(new PlayerJumpingBehaviour(this));
             BehaviourMachine.AddBehaviour(new PlayerDyingBehaviour(this));
             BehaviourMachine.AddBehaviour(new PlayerLevelTransitionBehaviour(this));
-            BehaviourMachine.AddBehaviour(new PlayerRockBehaviour(this)
+            /*BehaviourMachine.AddBehaviour(new PlayerRockBehaviour(this)
             {
                 Enabled = true
-            });
+            });*/
             BehaviourMachine.AddBehaviour(new PlayerDashBehaviour(this)
             {
                 Enabled = true
@@ -131,12 +133,36 @@ namespace Game.Player
             BehaviourMachine.ChangeBehaviour(typeof(PlayerFallingBehaviour));
             ResetOnGrounded();
             InputHandler.JumpButton.OnPress += OnJumpPressed;
-            GameManager.OnLevelChanged += LevelChanged;
+            InputHandler.RockButton.OnPress += TrySetRespawn;
+            //GameManager.OnLevelChanged += LevelChanged;
             transform.parent = null;
-
+            TrySetRespawn(true);
         }
 
-        private void LevelChanged(GameManager.LevelTransitionState state)
+        public void ForceSetRespawn()
+        {
+            TrySetRespawn(true);
+        }
+
+        public void TrySetRespawn()
+        {
+            TrySetRespawn(false);
+        }
+
+        private void TrySetRespawn(bool force)
+        {
+            if (MovementController.Grounded || force)
+            {
+                //TODO: Check if on solid ground and not a boulder
+                if (CurrentRespawn == false)
+                {
+                    CurrentRespawn = Instantiate(RespawnPrefab);
+                }
+                CurrentRespawn.transform.position = transform.position;
+            }
+        }
+
+        /*private void LevelChanged(GameManager.LevelTransitionState state)
         {
             switch (state)
             {
@@ -148,8 +174,7 @@ namespace Game.Player
                 case GameManager.LevelTransitionState.AfterTravelling:
                     break;
             }
-        }
-
+        }*/
 
         void OnDestroy()
         {
@@ -268,15 +293,17 @@ namespace Game.Player
         public async void Respawn(bool hardRespawn = false)
         {
 
+
+
             if (hardRespawn) // reload scene
             {
-                GameManager.DoHardRespawn();
+                //GameManager.DoHardRespawn();
             }
             else
             {
 
                 IsDead = false;
-                var startPos = GameManager.GetRespawnPosition(hardRespawn);
+                var startPos = CurrentRespawn.transform.position;
                 Debug.DrawRay(startPos, Vector2.down * 10, Color.red, 1);
                 var groundOffset = PlayerStats.DefaultColliderSize.y / 2;
                 var hit = Physics2D.Raycast(startPos, Vector2.down, 10, LayerReference.TerrainLayer);
@@ -334,7 +361,6 @@ namespace Game.Player
         {
             MarkAsDead();
         }
-
 
         public void PlaySFX(SFXEvent EventContainer)
         {

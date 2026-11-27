@@ -5266,6 +5266,7 @@ MonoBehaviour:
   SpriteRenderer: {fileID: 1335278927624055135}
   CameraComposer: {fileID: 0}
   SoundList: {fileID: 11400000, guid: b8f17df4a7aaea544a00d3cc59a1d819, type: 2}
+  RespawnPrefab: {fileID: 5854418340705558040, guid: 3611b849c1448be4294bcb66d2a39350, type: 3}
 --- !u!95 &8524267514828517466
 Animator:
   serializedVersion: 7

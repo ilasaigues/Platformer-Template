@@ -7,8 +7,8 @@
   <Project Path="FMODUnityEditor.csproj" />
   <Project Path="Game.Settings.csproj" />
   <Project Path="FMODUnity.csproj" />
-  <Project Path="LevelElements.csproj" />
   <Project Path="Game.Hazards.csproj" />
+  <Project Path="Game.LevelElements.csproj" />
   <Project Path="Game.ScriptableObjects.csproj" />
   <Project Path="Game.SaveManagement.csproj" />
   <Project Path="Game.TimeContext.csproj" />

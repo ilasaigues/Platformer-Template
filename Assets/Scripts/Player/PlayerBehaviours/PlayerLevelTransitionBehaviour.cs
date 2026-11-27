@@ -9,7 +9,7 @@ namespace Game.PlayerBehaviour
 
         public override BehaviourChangeRequest VerifyBehaviour()
         {
-            if (!BehaviourTarget.GameManager.ChangingLevel)
+            if (!BehaviourTarget.TravellingLevel)
             {
                 if (BehaviourTarget.MovementController.Grounded)
                 {

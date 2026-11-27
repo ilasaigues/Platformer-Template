@@ -7,7 +7,6 @@ public class ProjectBinder : MonoInstaller
     public VFXSpawner VFXSpawner;
     public GameInputHandler GameInputHandler;
     public SceneTransitionManager SceneTransitionManager;
-    public WorldManager WorldManager;
     public UIInputHandler UIInputHandler;
     public AudioManager AudioManager;
 
@@ -19,7 +18,6 @@ public class ProjectBinder : MonoInstaller
         QuickBind(VFXSpawner);
         QuickBind(GameInputHandler);
         QuickBind(SceneTransitionManager);
-        QuickBind(WorldManager);
         QuickBind(UIInputHandler);
         QuickBind(ApplicationStateManager);
         QuickBind(AudioManager);

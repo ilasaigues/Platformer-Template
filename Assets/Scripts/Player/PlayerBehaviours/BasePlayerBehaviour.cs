@@ -10,7 +10,7 @@ namespace Game.PlayerBehaviour
 
         public override BehaviourChangeRequest VerifyBehaviour()
         {
-            if (BehaviourTarget.GameManager.ChangingLevel)
+            if (BehaviourTarget.TravellingLevel)
             {
                 if (this is PlayerLevelTransitionBehaviour) return null;
                 return BehaviourChangeRequest.New<PlayerLevelTransitionBehaviour>();

@@ -28,7 +28,7 @@ namespace Game.PlayerBehaviour
             PlayAnim(BehaviourTarget.PlayerAnimator.AnimationList.Death);
             BehaviourTarget.MovementController.SetVelocity(Vector2.zero);
 
-            var respawnPos = BehaviourTarget.GameManager.GetRespawnPosition();
+            var respawnPos = BehaviourTarget.CurrentRespawn.transform.position;
             Vector2 particlePosition = respawnPos + Vector3.up * 8.ToPixels();
             BehaviourTarget.VFXSpawner.PlayFX(BehaviourTarget.VFXSpawner.VFXList.Respawn_Particles, particlePosition, 1, false);
 
@@ -54,7 +54,7 @@ namespace Game.PlayerBehaviour
                 _startedMovementTransition = true;
                 LeanTween.move(
                     BehaviourTarget.gameObject,
-                    BehaviourTarget.GameManager.GetRespawnPosition(),
+                    BehaviourTarget.CurrentRespawn.transform.position,
                     BehaviourTarget.PlayerStats.DeathDuration * .5f)
                     .setEaseOutQuad().setDelay(BehaviourTarget.PlayerStats.DeathDuration * .75f)
                     .setTimeContext(BehaviourTarget.TimeContext);
