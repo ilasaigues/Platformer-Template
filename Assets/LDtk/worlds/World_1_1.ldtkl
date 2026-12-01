@@ -159,52 +159,7 @@
 			"seed": 8351036,
 			"overrideTilesetUid": null,
 			"gridTiles": [],
-			"entityInstances": [
-				{
-					"__identifier": "Soft_respawn",
-					"__grid": [23,16],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#6EFF00",
-					"iid": "ed051e60-bde0-11f1-bea9-392aaa45ed54",
-					"width": 80,
-					"height": 96,
-					"defUid": 291,
-					"px": [368,256],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 16, "cy": 19 }, "__tile": null, "defUid": 296, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["16,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Soft", "__tile": null, "defUid": 299, "realEditorValues": [] }
-					],
-					"__worldX": 1032,
-					"__worldY": -440
-				},
-				{
-					"__identifier": "Hard_respawn",
-					"__grid": [3,15],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#FF0000",
-					"iid": "6cd85ad0-bde0-11f1-bea9-dd9b93b9a2b4",
-					"width": 48,
-					"height": 80,
-					"defUid": 292,
-					"px": [48,240],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 4, "cy": 19 }, "__tile": null, "defUid": 297, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["4,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Hard", "__tile": null, "defUid": 300, "realEditorValues": [] }
-					],
-					"__worldX": 712,
-					"__worldY": -456
-				}
-			]
+			"entityInstances": []
 		},
 		{
 			"__identifier": "Bounds",
@@ -301,8 +256,8 @@
 			"__opacity": 1,
 			"__pxTotalOffsetX": 0,
 			"__pxTotalOffsetY": 0,
-			"__tilesetDefUid": 369,
-			"__tilesetRelPath": "../Sprites/Tilesets/Terrain/grass.png",
+			"__tilesetDefUid": 951,
+			"__tilesetRelPath": "../Sprites/Tilesets/Terrain/world_1.png",
 			"iid": "94a97d6d-bde0-11f1-bea9-47308a0c059a",
 			"levelId": 744,
 			"layerDefUid": 370,

@@ -221,96 +221,7 @@
 			"seed": 8351036,
 			"overrideTilesetUid": null,
 			"gridTiles": [],
-			"entityInstances": [
-				{
-					"__identifier": "Hard_respawn",
-					"__grid": [3,16],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#FF0000",
-					"iid": "05c16f00-bde0-11f1-bea9-778a06afb16a",
-					"width": 48,
-					"height": 64,
-					"defUid": 292,
-					"px": [48,256],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 4, "cy": 19 }, "__tile": null, "defUid": 297, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["4,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Hard", "__tile": null, "defUid": 300, "realEditorValues": [] }
-					],
-					"__worldX": 56,
-					"__worldY": 168
-				},
-				{
-					"__identifier": "Soft_respawn",
-					"__grid": [31,19],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#6EFF00",
-					"iid": "e18eea50-bde0-11f1-b33e-dfd599743950",
-					"width": 176,
-					"height": 80,
-					"defUid": 291,
-					"px": [496,304],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 28, "cy": 19 }, "__tile": null, "defUid": 296, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["28,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Soft", "__tile": null, "defUid": 299, "realEditorValues": [] }
-					],
-					"__worldX": 504,
-					"__worldY": 216
-				},
-				{
-					"__identifier": "Soft_respawn",
-					"__grid": [18,14],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#6EFF00",
-					"iid": "f1970070-bde0-11f1-986b-f3a7a60bba42",
-					"width": 128,
-					"height": 96,
-					"defUid": 291,
-					"px": [288,224],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 11, "cy": 19 }, "__tile": null, "defUid": 296, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["11,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Soft", "__tile": null, "defUid": 299, "realEditorValues": [] }
-					],
-					"__worldX": 296,
-					"__worldY": 136
-				},
-				{
-					"__identifier": "Soft_respawn",
-					"__grid": [57,7],
-					"__pivot": [0,0],
-					"__tags": ["spawn"],
-					"__tile": null,
-					"__smartColor": "#6EFF00",
-					"iid": "26a58e40-bde0-11f1-8399-a9c03d61be01",
-					"width": 160,
-					"height": 224,
-					"defUid": 291,
-					"px": [912,112],
-					"fieldInstances": [
-						{ "__identifier": "point", "__type": "Point", "__value": { "cx": 51, "cy": 19 }, "__tile": null, "defUid": 296, "realEditorValues": [{
-							"id": "V_String",
-							"params": ["51,19"]
-						}] },
-						{ "__identifier": "type", "__type": "LocalEnum.RespawnType", "__value": "Soft", "__tile": null, "defUid": 299, "realEditorValues": [] }
-					],
-					"__worldX": 920,
-					"__worldY": 24
-				}
-			]
+			"entityInstances": []
 		},
 		{
 			"__identifier": "Bounds",
@@ -443,8 +354,8 @@
 			"__opacity": 1,
 			"__pxTotalOffsetX": 0,
 			"__pxTotalOffsetY": 0,
-			"__tilesetDefUid": 369,
-			"__tilesetRelPath": "../Sprites/Tilesets/Terrain/grass.png",
+			"__tilesetDefUid": 951,
+			"__tilesetRelPath": "../Sprites/Tilesets/Terrain/world_1.png",
 			"iid": "32a616d8-96d0-11f1-872c-7741e667c559",
 			"levelId": 734,
 			"layerDefUid": 370,

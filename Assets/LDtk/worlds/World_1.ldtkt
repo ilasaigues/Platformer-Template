@@ -1,0 +1,52 @@
+{
+  "Rects": [
+    {
+      "x": 24,
+      "y": 8,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "x": 80,
+      "y": 24,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "x": 24,
+      "y": 48,
+      "w": 8,
+      "h": 8
+    }
+  ],
+  "Def": {
+    "__cHei": 10,
+    "__cWid": 14,
+    "cachedPixelData": {
+      "opaqueTiles": "01000011111100010000001111000001000011100011100000000000110000011100001111111111111111111111111111111111111111111111111111111111111111111111",
+      "averageColors": "f277f277f277e277e277e277f277f277f244f244f255f255e334e334e334f223e334d267f266e345e345e345f233f245f234f244e334e334d345e344d345f255e345e345e345e344f345f277f244f244e334e334f244f244f277f277d455e345e344e344e255e3454633e344e344e344f233f233d356d356e277e277e277f277f266f2773633863386333633f422f323f422f522f422f522f322f322f223f223f223f223f323f323f323f223f323f522f522f422f322f322f223f223f223f223f323f323f422f323f422f323f422f422f322f322f322f322f223f223f323f323f223f223f422f422f522f422f322f322f322f322f223f323f323f323f223f223f422f422f422f422f422f323f323f323f223f223f223f223"
+    },
+    "customData": [
+
+    ],
+    "embedAtlas": null,
+    "enumTags": [
+
+    ],
+    "identifier": "World_1",
+    "padding": 0,
+    "pxHei": 80,
+    "pxWid": 112,
+    "relPath": "../Sprites/Tilesets/Terrain/world_1.png",
+    "savedSelections": [
+
+    ],
+    "spacing": 0,
+    "tags": [
+      "Terrain"
+    ],
+    "tagsSourceEnumUid": null,
+    "tileGridSize": 8,
+    "uid": 951
+  }
+}
