@@ -1,3 +1,4 @@
+using Game.Player;
 using Unity.Cinemachine;
 using Unity.Mathematics;
 using UnityEngine;
@@ -17,8 +18,6 @@ public class CinemachineCameraController : MonoBehaviour
     public Vector2 GroundDamping;
     public Vector2 AirDamping;
 
-    [Inject]
-    GameManager _gameManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -43,7 +42,7 @@ public class CinemachineCameraController : MonoBehaviour
         {
             deadzoneRect.size = DeadzoneSize;
             Vector2 verticalmultiplier = -Mathf.Sign(_targetMovementController.Velocity.y) * Vector2.up;
-            _posComposer.TargetOffset = AirOffset*verticalmultiplier;
+            _posComposer.TargetOffset = AirOffset * verticalmultiplier;
             _posComposer.Lookahead.IgnoreY = false;
             _posComposer.Damping = AirDamping;
         }

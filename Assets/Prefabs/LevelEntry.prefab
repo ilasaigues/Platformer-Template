@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7253855397149979027}
   - component: {fileID: 4127915205995819107}
   - component: {fileID: 2859377315881822754}
-  - component: {fileID: 2147910438900965806}
+  - component: {fileID: 308974644887962800}
   m_Layer: 0
   m_Name: LevelEntry
   m_TagString: Untagged
@@ -120,7 +120,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &2147910438900965806
+--- !u!114 &308974644887962800
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -129,9 +129,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 421846556271540124}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8523e385acec0c04e982bdb1f035c126, type: 3}
+  m_Script: {fileID: 11500000, guid: f2d9639157e1203419420cb885bab8bf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RespawnTrigger
-  _respawnTransform: {fileID: 0}
-  _hardRespawnParticles: {fileID: 0}
-  respawnType: 1
+  m_EditorClassIdentifier: Game.LevelElements::Game.LevelElements.LevelStart
