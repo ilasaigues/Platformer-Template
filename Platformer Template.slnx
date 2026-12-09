@@ -4,6 +4,7 @@
   <Project Path="LeanTween.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="FMODUnityResonanceEditor.csproj" />
+  <Project Path="Game.Camera.csproj" />
   <Project Path="FMODUnityEditor.csproj" />
   <Project Path="Game.Settings.csproj" />
   <Project Path="FMODUnity.csproj" />

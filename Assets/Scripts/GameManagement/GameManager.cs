@@ -5,7 +5,6 @@ using System.Threading.Tasks;
 using Game.LevelElements;
 using Game.Player;
 using LDtkUnity;
-using Unity.Cinemachine;
 using UnityEngine;
 using Zenject;
 

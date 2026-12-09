@@ -4,7 +4,6 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using Game.PlayerBehaviour;
-using Unity.Cinemachine;
 using UnityEngine;
 using Zenject;
 namespace Game.Player
@@ -72,9 +71,6 @@ namespace Game.Player
         public SpriteRenderer SpriteRenderer;
 
         public int FacingDirection => SpriteRenderer.flipX ? -1 : 1;
-
-        public CinemachinePositionComposer CameraComposer;
-
 
         public int RemainingLives { get; private set; }
 
