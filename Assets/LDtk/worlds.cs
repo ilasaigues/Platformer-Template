@@ -22,8 +22,17 @@ public enum Orientation
 /// <summary>
 /// LDtk Enum for worlds
 /// </summary>
-public enum RespawnType
+public enum Axis
 {
-    Soft,
-    Hard
+    X,
+    Y
+}
+
+/// <summary>
+/// LDtk Enum for worlds
+/// </summary>
+public enum Value
+{
+    Positive,
+    Negative
 }
