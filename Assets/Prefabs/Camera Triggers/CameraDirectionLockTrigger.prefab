@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7983953444389582083}
   - component: {fileID: 5250977342779695625}
   - component: {fileID: -6613168236025061425}
+  - component: {fileID: 3471991358396033055}
   m_Layer: 13
   m_Name: CameraDirectionLockTrigger
   m_TagString: Untagged
@@ -91,3 +92,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34204dc60a0584844b601110a4763262, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LDtkColliderResize
+--- !u!114 &3471991358396033055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4239844940828008478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbca0d4a6f0805141ae22b85de9e1c59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'

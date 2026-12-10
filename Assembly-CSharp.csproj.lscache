@@ -54,7 +54,9 @@ TemporaryDependencyNodeTargetIdentifier=netstandard2.1
 
 [sourceFiles]
 Assets/Scripts/
- CameraTriggersPlaceholders/CameraAxisLockPlaceholder.cs
+ CameraTriggersPlaceholders/
+  CameraAxisLockPlaceholder.cs
+  CameraDirectionLockPlaceholder.cs
  LDtk/LDtkColliderResize.cs
  PauseController/PauseController.cs
  Zenject Bindings/ProjectBinder.cs

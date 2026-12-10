@@ -54,7 +54,7 @@
 			"entityInstances": [
 				{
 					"__identifier": "CameraAxisLockTrigger",
-					"__grid": [20,13],
+					"__grid": [21,10],
 					"__pivot": [0,0],
 					"__tags": ["CameraTrigger"],
 					"__tile": null,
@@ -63,19 +63,44 @@
 					"width": 80,
 					"height": 48,
 					"defUid": 1018,
-					"px": [320,208],
+					"px": [336,160],
 					"fieldInstances": [
 						{ "__identifier": "axis", "__type": "LocalEnum.LDtkAxis", "__value": "X", "__tile": null, "defUid": 1035, "realEditorValues": [{
 							"id": "V_String",
 							"params": ["X"]
 						}] },
-						{ "__identifier": "anchorPoint", "__type": "Point", "__value": { "cx": 28, "cy": 12 }, "__tile": null, "defUid": 1032, "realEditorValues": [{
+						{ "__identifier": "anchorPoint", "__type": "Point", "__value": { "cx": 30, "cy": 11 }, "__tile": null, "defUid": 1032, "realEditorValues": [{
 							"id": "V_String",
-							"params": ["28,12"]
+							"params": ["30,11"]
 						}] }
 					],
-					"__worldX": 328,
-					"__worldY": 120
+					"__worldX": 344,
+					"__worldY": 72
+				},
+				{
+					"__identifier": "CameraDirectionLockTrigger",
+					"__grid": [31,11],
+					"__pivot": [0,0],
+					"__tags": ["CameraTrigger"],
+					"__tile": null,
+					"__smartColor": "#1ABE3D",
+					"iid": "2d6c9f20-e4f0-11f1-866e-03d0429c9c88",
+					"width": 80,
+					"height": 64,
+					"defUid": 1027,
+					"px": [496,176],
+					"fieldInstances": [
+						{ "__identifier": "axis", "__type": "LocalEnum.LDtkAxis", "__value": "X", "__tile": null, "defUid": 1034, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["X"]
+						}] },
+						{ "__identifier": "value", "__type": "LocalEnum.LDtkValue", "__value": "Positive", "__tile": null, "defUid": 1033, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["Positive"]
+						}] }
+					],
+					"__worldX": 504,
+					"__worldY": 88
 				}
 			]
 		},
