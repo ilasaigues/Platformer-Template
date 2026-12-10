@@ -11,7 +11,7 @@
 /// <summary>
 /// LDtk Enum for worlds
 /// </summary>
-public enum Orientation
+public enum LDtkOrientation
 {
     Up,
     Down,
@@ -22,7 +22,7 @@ public enum Orientation
 /// <summary>
 /// LDtk Enum for worlds
 /// </summary>
-public enum Axis
+public enum LDtkAxis
 {
     X,
     Y
@@ -31,7 +31,7 @@ public enum Axis
 /// <summary>
 /// LDtk Enum for worlds
 /// </summary>
-public enum Value
+public enum LDtkValue
 {
     Positive,
     Negative

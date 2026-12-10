@@ -65,22 +65,22 @@ namespace Game.Hazards
         {
             transform.localScale = Vector3.one;
             Vector2 newSize = GetComponent<LDtkComponentEntity>().Size;
-            switch (fields.GetEnum<Orientation>("direction"))
+            switch (fields.GetEnum<LDtkOrientation>("direction"))
             {
-                case Orientation.Up:
+                case LDtkOrientation.Up:
                     transform.rotation = Quaternion.Euler(Vector3.zero);
                     break;
-                case Orientation.Down:
+                case LDtkOrientation.Down:
                     transform.rotation = Quaternion.Euler(new Vector3(180, 0, 0));
                     transform.position += Vector3.up;
                     break;
-                case Orientation.Left:
+                case LDtkOrientation.Left:
                     transform.rotation = Quaternion.Euler(new Vector3(0, 0, 90));
                     transform.position += Vector3.right;
                     newSize.x = newSize.y;
                     newSize.y = 1;
                     break;
-                case Orientation.Right:
+                case LDtkOrientation.Right:
                     transform.rotation = Quaternion.Euler(new Vector3(0, 180, 90));
                     //transform.position += Vector3.left;
                     newSize.x = newSize.y;

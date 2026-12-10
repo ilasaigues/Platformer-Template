@@ -29,6 +29,57 @@
 	"fieldInstances": [],
 	"layerInstances": [
 		{
+			"__identifier": "CameraTriggers",
+			"__type": "Entities",
+			"__cWid": 73,
+			"__cHei": 29,
+			"__gridSize": 16,
+			"__opacity": 1,
+			"__pxTotalOffsetX": 0,
+			"__pxTotalOffsetY": 0,
+			"__tilesetDefUid": null,
+			"__tilesetRelPath": null,
+			"iid": "0ef14180-e4f0-11f1-9aea-55b9549ed863",
+			"levelId": 734,
+			"layerDefUid": 1036,
+			"pxOffsetX": 0,
+			"pxOffsetY": 0,
+			"visible": true,
+			"optionalRules": [],
+			"intGridCsv": [],
+			"autoLayerTiles": [],
+			"seed": 7902945,
+			"overrideTilesetUid": null,
+			"gridTiles": [],
+			"entityInstances": [
+				{
+					"__identifier": "CameraAxisLockTrigger",
+					"__grid": [20,13],
+					"__pivot": [0,0],
+					"__tags": ["CameraTrigger"],
+					"__tile": null,
+					"__smartColor": "#0064B0",
+					"iid": "9187f7d0-e4f0-11f1-866e-372d16b9b389",
+					"width": 80,
+					"height": 48,
+					"defUid": 1018,
+					"px": [320,208],
+					"fieldInstances": [
+						{ "__identifier": "axis", "__type": "LocalEnum.LDtkAxis", "__value": "X", "__tile": null, "defUid": 1035, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["X"]
+						}] },
+						{ "__identifier": "anchorPoint", "__type": "Point", "__value": { "cx": 28, "cy": 12 }, "__tile": null, "defUid": 1032, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["28,12"]
+						}] }
+					],
+					"__worldX": 328,
+					"__worldY": 120
+				}
+			]
+		},
+		{
 			"__identifier": "Hazards",
 			"__type": "Entities",
 			"__cWid": 73,
@@ -65,7 +116,7 @@
 					"defUid": 272,
 					"px": [288,320],
 					"fieldInstances": [
-						{ "__identifier": "direction", "__type": "LocalEnum.Orientation", "__value": "Up", "__tile": null, "defUid": 286, "realEditorValues": [] },
+						{ "__identifier": "direction", "__type": "LocalEnum.LDtkOrientation", "__value": "Up", "__tile": null, "defUid": 286, "realEditorValues": [] },
 						{ "__identifier": "upTime", "__type": "Float", "__value": 1, "__tile": null, "defUid": 289, "realEditorValues": [] },
 						{ "__identifier": "downTime", "__type": "Float", "__value": 1, "__tile": null, "defUid": 290, "realEditorValues": [] },
 						{ "__identifier": "offset", "__type": "Float", "__value": 0, "__tile": null, "defUid": 307, "realEditorValues": [] }
@@ -86,7 +137,7 @@
 					"defUid": 270,
 					"px": [928,144],
 					"fieldInstances": [
-						{ "__identifier": "boulderDirections", "__type": "Array<LocalEnum.Orientation>", "__value": [ "Down", "Up" ], "__tile": null, "defUid": 283, "realEditorValues": [ null, {
+						{ "__identifier": "boulderDirections", "__type": "Array<LocalEnum.LDtkOrientation>", "__value": [ "Down", "Up" ], "__tile": null, "defUid": 283, "realEditorValues": [ null, {
 							"id": "V_String",
 							"params": ["Up"]
 						} ] },

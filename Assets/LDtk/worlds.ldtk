@@ -11,7 +11,7 @@
 	"iid": "de20f100-fa90-11f0-b9bd-416ed0b8c0b0",
 	"jsonVersion": "1.5.3",
 	"appBuildId": 473703,
-	"nextUid": 1036,
+	"nextUid": 1037,
 	"identifierStyle": "Capitalize",
 	"toc": [],
 	"worldLayout": null,
@@ -41,6 +41,41 @@
 	"customCommands": [{ "command": "../../Library/LDtkTilesetExporter/ExportTilesetDefinition.exe \"worlds\"", "when": "AfterSave" }],
 	"flags": ["MultiWorlds"],
 	"defs": { "layers": [
+		{
+			"__type": "Entities",
+			"identifier": "CameraTriggers",
+			"type": "Entities",
+			"uid": 1036,
+			"doc": null,
+			"uiColor": null,
+			"gridSize": 16,
+			"guideGridWid": 0,
+			"guideGridHei": 0,
+			"displayOpacity": 1,
+			"inactiveOpacity": 0.6,
+			"hideInList": false,
+			"hideFieldsWhenInactive": true,
+			"canSelectWhenInactive": true,
+			"renderInWorldView": true,
+			"pxOffsetX": 0,
+			"pxOffsetY": 0,
+			"parallaxFactorX": 0,
+			"parallaxFactorY": 0,
+			"parallaxScaling": true,
+			"requiredTags": ["CameraTrigger"],
+			"excludedTags": [],
+			"autoTilesKilledByOtherLayerUid": null,
+			"uiFilterTags": [],
+			"useAsyncRender": false,
+			"intGridValues": [],
+			"intGridValuesGroups": [],
+			"autoRuleGroups": [],
+			"autoSourceLayerDefUid": null,
+			"tilesetDefUid": null,
+			"tilePivotX": 0,
+			"tilePivotY": 0,
+			"biomeFieldUid": null
+		},
 		{
 			"__type": "Entities",
 			"identifier": "Hazards",
@@ -10999,7 +11034,7 @@
 				{
 					"identifier": "boulderDirections",
 					"doc": null,
-					"__type": "Array<LocalEnum.Orientation>",
+					"__type": "Array<LocalEnum.LDtkOrientation>",
 					"uid": 283,
 					"type": "F_Enum(55)",
 					"isArray": true,
@@ -11184,7 +11219,7 @@
 				{
 					"identifier": "direction",
 					"doc": null,
-					"__type": "LocalEnum.Orientation",
+					"__type": "LocalEnum.LDtkOrientation",
 					"uid": 286,
 					"type": "F_Enum(55)",
 					"isArray": false,
@@ -11371,7 +11406,7 @@
 				{
 					"identifier": "direction",
 					"doc": null,
-					"__type": "LocalEnum.Orientation",
+					"__type": "LocalEnum.LDtkOrientation",
 					"uid": 287,
 					"type": "F_Enum(55)",
 					"isArray": false,
@@ -11551,9 +11586,9 @@
 			"fieldDefs": []
 		},
 		{
-			"identifier": "AxisLock",
+			"identifier": "CameraAxisLockTrigger",
 			"uid": 1018,
-			"tags": [],
+			"tags": ["CameraTrigger"],
 			"exportToToc": false,
 			"allowOutOfBounds": false,
 			"doc": null,
@@ -11570,7 +11605,7 @@
 			"fillOpacity": 1,
 			"lineOpacity": 1,
 			"hollow": false,
-			"color": "#E8010E",
+			"color": "#0064B0",
 			"renderMode": "Rectangle",
 			"showName": true,
 			"tilesetId": null,
@@ -11585,9 +11620,9 @@
 			"pivotY": 0,
 			"fieldDefs": [
 				{
-					"identifier": "Axis",
+					"identifier": "axis",
 					"doc": null,
-					"__type": "LocalEnum.Axis",
+					"__type": "LocalEnum.LDtkAxis",
 					"uid": 1035,
 					"type": "F_Enum(298)",
 					"isArray": false,
@@ -11622,13 +11657,13 @@
 					"tilesetUid": null
 				},
 				{
-					"identifier": "Point",
+					"identifier": "anchorPoint",
 					"doc": null,
 					"__type": "Point",
 					"uid": 1032,
 					"type": "F_Point",
 					"isArray": false,
-					"canBeNull": true,
+					"canBeNull": false,
 					"arrayMinLength": null,
 					"arrayMaxLength": null,
 					"editorDisplayMode": "PointPath",
@@ -11661,9 +11696,9 @@
 			]
 		},
 		{
-			"identifier": "DirectionLock",
+			"identifier": "CameraDirectionLockTrigger",
 			"uid": 1027,
-			"tags": [],
+			"tags": ["CameraTrigger"],
 			"exportToToc": false,
 			"allowOutOfBounds": false,
 			"doc": null,
@@ -11680,7 +11715,7 @@
 			"fillOpacity": 1,
 			"lineOpacity": 1,
 			"hollow": false,
-			"color": "#0143E8",
+			"color": "#1ABE3D",
 			"renderMode": "Rectangle",
 			"showName": true,
 			"tilesetId": null,
@@ -11697,7 +11732,7 @@
 				{
 					"identifier": "Axis",
 					"doc": null,
-					"__type": "LocalEnum.Axis",
+					"__type": "LocalEnum.LDtkAxis",
 					"uid": 1034,
 					"type": "F_Enum(298)",
 					"isArray": false,
@@ -11734,7 +11769,7 @@
 				{
 					"identifier": "Value",
 					"doc": null,
-					"__type": "LocalEnum.Value",
+					"__type": "LocalEnum.LDtkValue",
 					"uid": 1033,
 					"type": "F_Enum(1030)",
 					"isArray": false,
@@ -11771,9 +11806,9 @@
 			]
 		},
 		{
-			"identifier": "CameraBound",
+			"identifier": "CameraBlockerTrigger",
 			"uid": 1028,
-			"tags": [],
+			"tags": ["CameraTrigger"],
 			"exportToToc": false,
 			"allowOutOfBounds": false,
 			"doc": null,
@@ -11790,7 +11825,7 @@
 			"fillOpacity": 1,
 			"lineOpacity": 1,
 			"hollow": false,
-			"color": "#01E820",
+			"color": "#AB0033",
 			"renderMode": "Rectangle",
 			"showName": true,
 			"tilesetId": null,
@@ -12121,14 +12156,14 @@
 			}
 		}
 	], "enums": [
-		{ "identifier": "Orientation", "uid": 55, "values": [
+		{ "identifier": "LDtkOrientation", "uid": 55, "values": [
 			{ "id": "Up", "tileRect": null, "color": 16711748 },
 			{ "id": "Down", "tileRect": null, "color": 4412887 },
 			{ "id": "Left", "tileRect": null, "color": 15974656 },
 			{ "id": "Right", "tileRect": null, "color": 2287360 }
 		], "iconTilesetUid": null, "externalRelPath": null, "externalFileChecksum": null, "tags": [] },
-		{ "identifier": "Axis", "uid": 298, "values": [ { "id": "X", "tileRect": null, "color": 12463919 }, { "id": "Y", "tileRect": null, "color": 5494595 } ], "iconTilesetUid": null, "externalRelPath": null, "externalFileChecksum": null, "tags": [] },
-		{ "identifier": "Value", "uid": 1030, "values": [ { "id": "Positive", "tileRect": null, "color": 12463950 }, { "id": "Negative", "tileRect": null, "color": 4417495 } ], "iconTilesetUid": null, "externalRelPath": null, "externalFileChecksum": null, "tags": [] }
+		{ "identifier": "LDtkAxis", "uid": 298, "values": [ { "id": "X", "tileRect": null, "color": 12463919 }, { "id": "Y", "tileRect": null, "color": 5494595 } ], "iconTilesetUid": null, "externalRelPath": null, "externalFileChecksum": null, "tags": [] },
+		{ "identifier": "LDtkValue", "uid": 1030, "values": [ { "id": "Positive", "tileRect": null, "color": 12463950 }, { "id": "Negative", "tileRect": null, "color": 4417495 } ], "iconTilesetUid": null, "externalRelPath": null, "externalFileChecksum": null, "tags": [] }
 	], "externalEnums": [], "levelFields": [] },
 	"levels": [],
 	"worlds": [

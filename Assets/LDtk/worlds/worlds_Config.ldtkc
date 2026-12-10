@@ -12,6 +12,12 @@
     "ScaleEntities": true,
     "IntGridValues": [
         {
+            "_key": "Thorns_1",
+            "_asset": {
+                "instanceID": 0
+            }
+        },
+        {
             "_key": "Terrain_8x8_1",
             "_asset": {
                 "fileID": 11400000,
@@ -25,6 +31,12 @@
                 "fileID": 11400000,
                 "guid": "5377d35309705a649941e7c9beac70f8",
                 "type": 2
+            }
+        },
+        {
+            "_key": "Terrain_8x8_3",
+            "_asset": {
+                "instanceID": 0
             }
         },
         {
@@ -72,14 +84,6 @@
             }
         },
         {
-            "_key": "Thorns",
-            "_asset": {
-                "fileID": 8881450139756665115,
-                "guid": "5ba4bed3377dc0747a71240dcaa408fb",
-                "type": 3
-            }
-        },
-        {
             "_key": "BreakableTerrain",
             "_asset": {
                 "fileID": 4968985753700225028,
@@ -104,34 +108,6 @@
             }
         },
         {
-            "_key": "Soft_respawn",
-            "_asset": {
-                "fileID": 6236945957978861526,
-                "guid": "26e42e0a4159d7f419df3e8571f42a78",
-                "type": 3
-            }
-        },
-        {
-            "_key": "Hard_respawn",
-            "_asset": {
-                "fileID": 6236945957978861526,
-                "guid": "26e42e0a4159d7f419df3e8571f42a78",
-                "type": 3
-            }
-        },
-        {
-            "_key": "Key",
-            "_asset": {
-                "instanceID": 0
-            }
-        },
-        {
-            "_key": "Lock",
-            "_asset": {
-                "instanceID": 0
-            }
-        },
-        {
             "_key": "Level_start",
             "_asset": {
                 "fileID": 421846556271540124,
@@ -144,6 +120,30 @@
             "_asset": {
                 "fileID": 421846556271540124,
                 "guid": "c54d17afee571d34985a7c860dc07c36",
+                "type": 3
+            }
+        },
+        {
+            "_key": "CameraAxisLockTrigger",
+            "_asset": {
+                "fileID": 836093157223061641,
+                "guid": "d76db379926634843bb035cfb2ab54dc",
+                "type": 3
+            }
+        },
+        {
+            "_key": "CameraDirectionLockTrigger",
+            "_asset": {
+                "fileID": 4239844940828008478,
+                "guid": "6efd6a54fb9283c47be598b21d76d8ed",
+                "type": 3
+            }
+        },
+        {
+            "_key": "CameraBlockerTrigger",
+            "_asset": {
+                "fileID": 7084900676628458867,
+                "guid": "05fd969b98839fe42a5650064ef5dae1",
                 "type": 3
             }
         }

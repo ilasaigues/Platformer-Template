@@ -28,18 +28,18 @@ public class BreakableTerrainBehaviour : MonoBehaviour, ILDtkImportedFields
     public void OnLDtkImportFields(LDtkFields fields)
     {
         transform.localScale = Vector3.one;
-        switch (fields.GetEnum<Orientation>("direction"))
+        switch (fields.GetEnum<LDtkOrientation>("direction"))
         {
-            case Orientation.Up:
+            case LDtkOrientation.Up:
             transform.rotation = Quaternion.Euler(Vector3.zero);
             break;
-            case Orientation.Down:
+            case LDtkOrientation.Down:
             transform.rotation = Quaternion.Euler(new Vector3(0,0,180));
             break;
-            case Orientation.Left:
+            case LDtkOrientation.Left:
             transform.rotation = Quaternion.Euler(new Vector3(0,0,90));
             break;
-            case Orientation.Right:
+            case LDtkOrientation.Right:
             transform.rotation = Quaternion.Euler(new Vector3(0,0,270));
             break;
         }

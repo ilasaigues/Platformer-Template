@@ -66,17 +66,17 @@ namespace Game.Hazards
 
         public void OnLDtkImportFields(LDtkFields fields)
         {
-            Dictionary<Orientation, Vector2> convertedValue = new()
+            Dictionary<LDtkOrientation, Vector2> convertedValue = new()
         {
-            { Orientation.Up, Vector2.up },
-            { Orientation.Down, -Vector2.up },
-            { Orientation.Left, -Vector2.right },
-            { Orientation.Right, Vector2.right }
+            { LDtkOrientation.Up, Vector2.up },
+            { LDtkOrientation.Down, -Vector2.up },
+            { LDtkOrientation.Left, -Vector2.right },
+            { LDtkOrientation.Right, Vector2.right }
         };
             Velocities = new Vector2[fields.GetArraySize("boulderDirections")];
             for (int i = 0; i < Velocities.Length; i++)
             {
-                Velocities[i] = convertedValue[fields.GetEnumArray<Orientation>("boulderDirections")[i]] * fields.GetFloat("speed");
+                Velocities[i] = convertedValue[fields.GetEnumArray<LDtkOrientation>("boulderDirections")[i]] * fields.GetFloat("speed");
             }
             StopTime = fields.GetFloat("stopTime");
             transform.localScale = Vector3.one;

@@ -20,10 +20,14 @@ ScriptedImporter:
   _useParallax: 1
   _scaleEntities: 1
   _intGridValues:
+  - _key: Thorns_1
+    _asset: {instanceID: 0}
   - _key: Terrain_8x8_1
     _asset: {fileID: 11400000, guid: 11d72f96735c40d42ba25e4a2a316d0f, type: 2}
   - _key: Terrain_8x8_2
     _asset: {fileID: 11400000, guid: 5377d35309705a649941e7c9beac70f8, type: 2}
+  - _key: Terrain_8x8_3
+    _asset: {instanceID: 0}
   - _key: Doom_1
     _asset: {instanceID: 0}
   - _key: Background_1_Level_1
@@ -37,31 +41,31 @@ ScriptedImporter:
     _asset: {fileID: 6472507193060519818, guid: 810a1ca6dd2f2f649b9f8372c66c3693, type: 3}
   - _key: Trap
     _asset: {fileID: 2814438238396818025, guid: ef29f3c27b5f2ea40882a8043eac7460, type: 3}
-  - _key: Thorns
-    _asset: {fileID: 8881450139756665115, guid: 5ba4bed3377dc0747a71240dcaa408fb, type: 3}
   - _key: BreakableTerrain
     _asset: {fileID: 4968985753700225028, guid: 7640eced8a4cd4645925c1bd62459114, type: 3}
   - _key: World_start
     _asset: {fileID: 7969246784009727573, guid: 6545e83e3e44ebb4185007dbd0e0ab56, type: 3}
   - _key: World_end
     _asset: {fileID: 1542230894758452201, guid: aa60f1042f81b6c46951b78ab15e23b7, type: 3}
-  - _key: Soft_respawn
-    _asset: {fileID: 6236945957978861526, guid: 26e42e0a4159d7f419df3e8571f42a78, type: 3}
-  - _key: Hard_respawn
-    _asset: {fileID: 6236945957978861526, guid: 26e42e0a4159d7f419df3e8571f42a78, type: 3}
-  - _key: Key
-    _asset: {instanceID: 0}
-  - _key: Lock
-    _asset: {instanceID: 0}
   - _key: Level_start
     _asset: {fileID: 421846556271540124, guid: b49a5730a5fd6a543a3750bbe3847a31, type: 3}
   - _key: Level_end
     _asset: {fileID: 421846556271540124, guid: c54d17afee571d34985a7c860dc07c36, type: 3}
+  - _key: CameraAxisLockTrigger
+    _asset: {fileID: 836093157223061641, guid: d76db379926634843bb035cfb2ab54dc, type: 3}
+  - _key: CameraDirectionLockTrigger
+    _asset: {fileID: 4239844940828008478, guid: 6efd6a54fb9283c47be598b21d76d8ed, type: 3}
+  - _key: CameraBlockerTrigger
+    _asset: {fileID: 7084900676628458867, guid: 05fd969b98839fe42a5650064ef5dae1, type: 3}
   _enumGenerate: 1
   _enumPath: 
   _enumNamespace: 
   _useLayerCustomSortingOrders: 0
   _layerCustomSortingOrders:
+  - _ldtkLayerName: CameraTriggers
+    _ldtkLayerOrder: 0
+  - _ldtkLayerName: Hazards
+    _ldtkLayerOrder: 0
   - _ldtkLayerName: Interactables
     _ldtkLayerOrder: -1
   - _ldtkLayerName: Other
@@ -70,10 +74,10 @@ ScriptedImporter:
     _ldtkLayerOrder: -3
   - _ldtkLayerName: Bounds
     _ldtkLayerOrder: -4
+  - _ldtkLayerName: Thorns
+    _ldtkLayerOrder: -5
   - _ldtkLayerName: Terrain_8x8
     _ldtkLayerOrder: -6
-  - _ldtkLayerName: Hazards
-    _ldtkLayerOrder: 0
   - _ldtkLayerName: Doom
     _ldtkLayerOrder: -7
   - _ldtkLayerName: Background_1_Level

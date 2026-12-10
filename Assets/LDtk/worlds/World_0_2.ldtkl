@@ -29,6 +29,31 @@
 	"fieldInstances": [],
 	"layerInstances": [
 		{
+			"__identifier": "CameraTriggers",
+			"__type": "Entities",
+			"__cWid": 68,
+			"__cHei": 83,
+			"__gridSize": 16,
+			"__opacity": 1,
+			"__pxTotalOffsetX": 0,
+			"__pxTotalOffsetY": 0,
+			"__tilesetDefUid": null,
+			"__tilesetRelPath": null,
+			"iid": "0ef05720-e4f0-11f1-9aea-db23d188d911",
+			"levelId": 732,
+			"layerDefUid": 1036,
+			"pxOffsetX": 0,
+			"pxOffsetY": 0,
+			"visible": true,
+			"optionalRules": [],
+			"intGridCsv": [],
+			"autoLayerTiles": [],
+			"seed": 6718423,
+			"overrideTilesetUid": null,
+			"gridTiles": [],
+			"entityInstances": []
+		},
+		{
 			"__identifier": "Hazards",
 			"__type": "Entities",
 			"__cWid": 68,
@@ -65,7 +90,7 @@
 					"defUid": 272,
 					"px": [192,816],
 					"fieldInstances": [
-						{ "__identifier": "direction", "__type": "LocalEnum.Orientation", "__value": "Up", "__tile": null, "defUid": 286, "realEditorValues": [] },
+						{ "__identifier": "direction", "__type": "LocalEnum.LDtkOrientation", "__value": "Up", "__tile": null, "defUid": 286, "realEditorValues": [] },
 						{ "__identifier": "upTime", "__type": "Float", "__value": 1, "__tile": null, "defUid": 289, "realEditorValues": [] },
 						{ "__identifier": "downTime", "__type": "Float", "__value": 1, "__tile": null, "defUid": 290, "realEditorValues": [] },
 						{ "__identifier": "offset", "__type": "Float", "__value": 0, "__tile": null, "defUid": 307, "realEditorValues": [] }
