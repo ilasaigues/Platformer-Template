@@ -11657,7 +11657,7 @@
 					"tilesetUid": null
 				},
 				{
-					"identifier": "point",
+					"identifier": "anchorPoint",
 					"doc": null,
 					"__type": "Point",
 					"uid": 1032,
@@ -11730,7 +11730,7 @@
 			"pivotY": 0,
 			"fieldDefs": [
 				{
-					"identifier": "Axis",
+					"identifier": "axis",
 					"doc": null,
 					"__type": "LocalEnum.LDtkAxis",
 					"uid": 1034,
@@ -11767,7 +11767,7 @@
 					"tilesetUid": null
 				},
 				{
-					"identifier": "Value",
+					"identifier": "value",
 					"doc": null,
 					"__type": "LocalEnum.LDtkValue",
 					"uid": 1033,

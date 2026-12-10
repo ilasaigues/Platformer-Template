@@ -101,6 +101,22 @@
 					],
 					"__worldX": 504,
 					"__worldY": 88
+				},
+				{
+					"__identifier": "CameraBlockerTrigger",
+					"__grid": [17,14],
+					"__pivot": [0,0],
+					"__tags": ["CameraTrigger"],
+					"__tile": null,
+					"__smartColor": "#AB0033",
+					"iid": "5626ccb0-e4f0-11f1-866e-e3d44728f518",
+					"width": 64,
+					"height": 48,
+					"defUid": 1028,
+					"px": [272,224],
+					"fieldInstances": [],
+					"__worldX": 280,
+					"__worldY": 136
 				}
 			]
 		},
