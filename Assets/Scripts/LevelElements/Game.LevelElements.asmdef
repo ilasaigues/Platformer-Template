@@ -1,0 +1,19 @@
+{
+    "name": "Game.LevelElements",
+    "rootNamespace": "Game.LevelElements",
+    "references": [
+        "GUID:831b458ef8919c24ea12fb444fc41310",
+        "GUID:221b8600825ce894b97ee90b31d94d6d",
+        "GUID:e473a1231b4e4134ca693d358d3463aa",
+        "GUID:133c065e78a016f4e93fddd37ffdd0e9"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

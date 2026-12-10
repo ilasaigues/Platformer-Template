@@ -1,5 +1,9 @@
 fileFormatVersion: 2
-guid: 60317311b925d3345b5563c1d42d85e5
+<<<<<<<< HEAD:Assets/LDtk/worlds/backups/de20f100-fa90-11f0-b9bd-416ed0b8c0b0_2026-12-01_13-11-30/worlds/World_2_0.ldtkl.meta
+guid: 54f2342398ac74b4c96ba2c36ec370ed
+========
+guid: e75c3fe703487ae48b7adf6a07fdc5e1
+>>>>>>>> develop:Assets/LDtk/worlds/backups/de20f100-fa90-11f0-b9bd-416ed0b8c0b0_2026-11-03_18-23-58/worlds/World_2_0.ldtkl.meta
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
